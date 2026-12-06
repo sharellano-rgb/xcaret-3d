@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>Xcaret — Explorable 3D Diorama</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="./icon.svg" />
+    <script type="module" crossorigin src="./assets/index-BJO87KEr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-vlPIdvqM.css">
+  </head>
+  <body style="margin: 0">
+    <canvas id="world" style="display: block; width: 100vw; height: 100dvh"></canvas>
+    <div id="ui"></div>
+    <div
+      id="loading"
+      style="
+        position: fixed;
+        inset: 0;
+        background: white;
+        color: #103d35;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        z-index: 55;
+      "
+    >
+      <img width="60" height="60" style="justify-self: center" src="./icon.svg" />
+      <p style="font: 600 32px Georgia; margin: 14px">Xcaret</p>
+      <div id="loadtext" style="font: 14px system-ui">Preparando el paisaje…</div>
+    </div>
+  </body>
+</html>
